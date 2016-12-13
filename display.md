@@ -1,0 +1,1 @@
+display: inline, block, inline-block, table, table-cell, flex 등등

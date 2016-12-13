@@ -1,2 +1,2 @@
-:before { content:""; }
-:after { content:""; }
+* :before { content:""; }
+* :after { content:""; }

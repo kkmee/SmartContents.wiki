@@ -1,0 +1,1 @@
+line-height값을 기준으로 위냐 아래냐를 표현. display:inline일때 먹힌다. display:inline-block일 경우엔, 레이아웃의 기준점을 기준으로 표현됨
